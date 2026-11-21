@@ -31,3 +31,7 @@ The outcome is `Death.Rate` in `cdcfiremort`. It is continuous, and it is presen
 # Confounders
 
 Adjustment is limited to state and year, chosen before looking at the association. State accounts for stable differences across states, such as long-run differences in gun ownership and economic conditions. Year accounts for shocks shared by all states in the same year. Age, poverty, and other gun laws are not in these files, so they will not be adjusted for.
+
+# AI Disclosure
+
+I used Grok 4.7 High while working on this proposal, mainly for brainstorming research questions and checking grammar.
