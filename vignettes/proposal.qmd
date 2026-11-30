@@ -2,6 +2,7 @@
 title: "Project proposal"
 author: "Youjia Zhang"
 date: 2026-11-18
+bibliography: refs.bib
 ---
 
 BST260 Teaching Team, Fall 2026
@@ -10,7 +11,7 @@ BST260 Teaching Team, Fall 2026
 
 How does having a restrictive handgun waiting-period law in effect relate to the state firearm mortality rate?
 
-The project will use two datasets: The exposure comes from `gunleg`. The outcome comes from `cdcfiremort`.
+This question is motivated by evidence that handgun waiting periods are associated with fewer firearm deaths [@Luca2017], and that mandatory handgun purchase delays are associated with lower homicide and suicide [@Edwards2018]. The exposure comes from `gunleg`. The outcome comes from `cdcfiremort`.
 
 # Unit of analysis and population
 
@@ -32,6 +33,4 @@ The outcome is `Death.Rate` in `cdcfiremort`. It is continuous, and it is presen
 
 Adjustment is limited to state and year, chosen before looking at the association. State accounts for stable differences across states, such as long-run differences in gun ownership and economic conditions. Year accounts for shocks shared by all states in the same year. Age, poverty, and other gun laws are not in these files, so they will not be adjusted for.
 
-# AI Disclosure
-
-I used Grok 4.7 High while working on this proposal, mainly for brainstorming research questions and checking grammar.
+I used Grok 4.7 High while working on this proposal.
